@@ -1,1 +1,2 @@
 welcome to shopping app
+wishlist feature added
